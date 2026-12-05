@@ -1,0 +1,4 @@
+# Hasil kompilasi rustc
+main
+*.exe
+*.pdb
