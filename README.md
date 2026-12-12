@@ -30,14 +30,14 @@ Jika belum terpasang, ikuti panduan pada materi [01 - Introduction & Installatio
 | 12  | [Option & Result](./12-option-result/README.md)                         | `Option<T>`, `Result<T, E>`, `match`, `if let`, dan operator `?`           | ✅ Selesai      |
 | 13  | [Generics](./13-generics/README.md)                                     | Generics pada fungsi, `struct`, `enum`, multiple generics, dan trait bound | ✅ Selesai      |
 | 14  | [Traits](./14-traits/README.md)                                         | Trait, default implementation, trait bound, dan operator overloading       | ✅ Selesai      |
-| 15  | Modules & Packages                                                      | Pengorganisasian kode dengan `mod`, crate, dan package                     | 🚧 Segera Hadir |
+| 15  | [Modules & Packages](./15-modules-packages/README.md)                 | `mod`, `pub`, sub-module, crate, package, dan crate eksternal (`rand`)     | ✅ Selesai      |
 | 16  | Error Handling                                                          | `panic!`, `Result`, dan operator `?`                                       | 🚧 Segera Hadir |
 | 17  | Collections                                                             | `Vec<T>`, `HashMap`, dan koleksi standar lainnya                           | 🚧 Segera Hadir |
 | 18  | Iterators                                                               | Konsep iterator dan method adapter                                         | 🚧 Segera Hadir |
 | 19  | Closures                                                                | Anonymous function dan capture environment                                 | 🚧 Segera Hadir |
 | 20  | Concurrency                                                             | Thread, message passing, dan shared state                                  | 🚧 Segera Hadir |
 
-> **Catatan:** Materi `15` sampai `20` masih dalam rencana dan akan ditambahkan secara berkala.
+> **Catatan:** Materi `16` sampai `20` masih dalam rencana dan akan ditambahkan secara berkala.
 
 ## Struktur Direktori
 
@@ -57,7 +57,7 @@ rust-learning/
 ├── 12-option-result/
 ├── 13-generics/
 ├── 14-traits/
-├── 15-modules-packages/          (rencana)
+├── 15-modules-packages/
 ├── 16-error-handling/            (rencana)
 ├── 17-collections/               (rencana)
 ├── 18-iterators/                 (rencana)
