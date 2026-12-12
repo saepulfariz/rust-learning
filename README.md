@@ -27,7 +27,7 @@ Jika belum terpasang, ikuti panduan pada materi [01 - Introduction & Installatio
 | 09  | [Slices & Strings](./09-slices-strings/README.md)                       | `&str`, `String`, dan slice pada array                                     | ✅ Selesai      |
 | 10  | [Structs](./10-structs/README.md)                                       | Struct, mutable struct, shorthand, update syntax, tuple & unit-like struct | ✅ Selesai      |
 | 11  | [Enums & Pattern Matching](./11-enums-pattern-matching/README.md)       | Definisi `enum`, varian dengan data & struct, `match`, dan `if let`        | ✅ Selesai      |
-| 12  | Option & Result                                                         | Penanganan nilai opsional dan hasil operasi                                | 🚧 Segera Hadir |
+| 12  | [Option & Result](./12-option-result/README.md)                         | `Option<T>`, `Result<T, E>`, `match`, `if let`, dan operator `?`           | ✅ Selesai      |
 | 13  | Generics                                                                | Tipe generik pada fungsi, struct, dan enum                                 | 🚧 Segera Hadir |
 | 14  | Traits                                                                  | Shared behavior dan trait bounds                                           | 🚧 Segera Hadir |
 | 15  | Modules & Packages                                                      | Pengorganisasian kode dengan `mod`, crate, dan package                     | 🚧 Segera Hadir |
@@ -37,7 +37,7 @@ Jika belum terpasang, ikuti panduan pada materi [01 - Introduction & Installatio
 | 19  | Closures                                                                | Anonymous function dan capture environment                                 | 🚧 Segera Hadir |
 | 20  | Concurrency                                                             | Thread, message passing, dan shared state                                  | 🚧 Segera Hadir |
 
-> **Catatan:** Materi `12` sampai `20` masih dalam rencana dan akan ditambahkan secara berkala.
+> **Catatan:** Materi `13` sampai `20` masih dalam rencana dan akan ditambahkan secara berkala.
 
 ## Struktur Direktori
 
@@ -54,7 +54,7 @@ rust-learning/
 ├── 09-slices-strings/
 ├── 10-structs/
 ├── 11-enums-pattern-matching/
-├── 12-option-result/             (rencana)
+├── 12-option-result/
 ├── 13-generics/                  (rencana)
 ├── 14-traits/                    (rencana)
 ├── 15-modules-packages/          (rencana)
