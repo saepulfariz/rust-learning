@@ -35,9 +35,9 @@ Jika belum terpasang, ikuti panduan pada materi [01 - Introduction & Installatio
 | 17  | [Collections](./17-collections/README.md)                               | `Vec<T>`, `HashMap<K, V>`, dan `HashSet<T>`                                | ✅ Selesai      |
 | 18  | [Iterators](./18-iterators/README.md)                                   | `iter()`, `iter_mut()`, `map()`, `filter()`, `collect()`, dan lazy evaluation | ✅ Selesai      |
 | 19  | [Closures](./19-closures/README.md)                                     | Anonymous function, type inference, `move`, iterator, dan `Box<dyn Fn>`    | ✅ Selesai      |
-| 20  | Concurrency                                                             | Thread, message passing, dan shared state                                  | 🚧 Segera Hadir |
+| 20  | [Concurrency](./20-concurrency/README.md)                               | `thread::spawn`, `mpsc` channel, `Arc<Mutex<T>>`, dan `async`/`await` (Tokio) | ✅ Selesai      |
 
-> **Catatan:** Materi `20` masih dalam rencana dan akan ditambahkan segera.
+> **Catatan:** Seluruh materi `01` sampai `20` telah tersedia beserta contoh kodenya.
 
 ## Struktur Direktori
 
@@ -62,7 +62,7 @@ rust-learning/
 ├── 17-collections/
 ├── 18-iterators/
 ├── 19-closures/
-└── 20-concurrency/               (rencana)
+└── 20-concurrency/
 ```
 
 ## Cara Menjalankan Contoh
