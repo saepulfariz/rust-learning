@@ -1,0 +1,2 @@
+Halo dari data.txt!
+Ini adalah file contoh untuk materi Error Handling di Rust.
