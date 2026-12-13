@@ -32,12 +32,12 @@ Jika belum terpasang, ikuti panduan pada materi [01 - Introduction & Installatio
 | 14  | [Traits](./14-traits/README.md)                                         | Trait, default implementation, trait bound, dan operator overloading       | ✅ Selesai      |
 | 15  | [Modules & Packages](./15-modules-packages/README.md)                 | `mod`, `pub`, sub-module, crate, package, dan crate eksternal (`rand`)     | ✅ Selesai      |
 | 16  | [Error Handling](./16-error-handling/README.md)                         | `panic!`, `Result<T, E>`, `unwrap()`, `expect()`, dan operator `?`         | ✅ Selesai      |
-| 17  | Collections                                                             | `Vec<T>`, `HashMap`, dan koleksi standar lainnya                           | 🚧 Segera Hadir |
+| 17  | [Collections](./17-collections/README.md)                               | `Vec<T>`, `HashMap<K, V>`, dan `HashSet<T>`                                | ✅ Selesai      |
 | 18  | Iterators                                                               | Konsep iterator dan method adapter                                         | 🚧 Segera Hadir |
 | 19  | Closures                                                                | Anonymous function dan capture environment                                 | 🚧 Segera Hadir |
 | 20  | Concurrency                                                             | Thread, message passing, dan shared state                                  | 🚧 Segera Hadir |
 
-> **Catatan:** Materi `17` sampai `20` masih dalam rencana dan akan ditambahkan secara berkala.
+> **Catatan:** Materi `18` sampai `20` masih dalam rencana dan akan ditambahkan secara berkala.
 
 ## Struktur Direktori
 
@@ -59,7 +59,7 @@ rust-learning/
 ├── 14-traits/
 ├── 15-modules-packages/
 ├── 16-error-handling/
-├── 17-collections/               (rencana)
+├── 17-collections/
 ├── 18-iterators/                 (rencana)
 ├── 19-closures/                  (rencana)
 └── 20-concurrency/               (rencana)
