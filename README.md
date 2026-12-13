@@ -33,11 +33,11 @@ Jika belum terpasang, ikuti panduan pada materi [01 - Introduction & Installatio
 | 15  | [Modules & Packages](./15-modules-packages/README.md)                 | `mod`, `pub`, sub-module, crate, package, dan crate eksternal (`rand`)     | ✅ Selesai      |
 | 16  | [Error Handling](./16-error-handling/README.md)                         | `panic!`, `Result<T, E>`, `unwrap()`, `expect()`, dan operator `?`         | ✅ Selesai      |
 | 17  | [Collections](./17-collections/README.md)                               | `Vec<T>`, `HashMap<K, V>`, dan `HashSet<T>`                                | ✅ Selesai      |
-| 18  | Iterators                                                               | Konsep iterator dan method adapter                                         | 🚧 Segera Hadir |
+| 18  | [Iterators](./18-iterators/README.md)                                   | `iter()`, `iter_mut()`, `map()`, `filter()`, `collect()`, dan lazy evaluation | ✅ Selesai      |
 | 19  | Closures                                                                | Anonymous function dan capture environment                                 | 🚧 Segera Hadir |
 | 20  | Concurrency                                                             | Thread, message passing, dan shared state                                  | 🚧 Segera Hadir |
 
-> **Catatan:** Materi `18` sampai `20` masih dalam rencana dan akan ditambahkan secara berkala.
+> **Catatan:** Materi `19` dan `20` masih dalam rencana dan akan ditambahkan secara berkala.
 
 ## Struktur Direktori
 
@@ -60,7 +60,7 @@ rust-learning/
 ├── 15-modules-packages/
 ├── 16-error-handling/
 ├── 17-collections/
-├── 18-iterators/                 (rencana)
+├── 18-iterators/
 ├── 19-closures/                  (rencana)
 └── 20-concurrency/               (rencana)
 ```
